@@ -1,0 +1,400 @@
+/* novo-styles.css */
+:root {
+    --primary-color: #edc282;
+    --secondary-color: #edc282;
+    --accent-color: #ff6584;
+    --dark-color: #edc282;
+    --light-color: #1c1814;
+    --border-color: #7d6240;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    color: var(--dark-color);
+    line-height: 1.6;
+    background-image: url('Assets/LibraryofRuinaArtwork1.png');
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Assimétrico */
+.hero-asymmetric {
+    position: relative;
+    background: linear-gradient(135deg, var(--light-color) 0%, #1c1814 100%);
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.hero-asymmetric::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 80px;
+    background: inherit;
+    clip-path: polygon(0 0, 100% 40%, 100% 100%, 0% 100%);
+    z-index: 1;
+}
+
+.hero-asymmetric .container {
+    margin: 0 auto;
+    text-align: center;
+    padding-right: 0;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 40px;
+}
+
+.hero-image {
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.hero-asymmetric h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-asymmetric .subheadline {
+    font-size: 1.3rem;
+    font-family: 'AritaBuri, serif';
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Botões */
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #1c1814;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(108, 99, 255, 0.2);
+}
+
+/* Seção Como Funciona */
+.how-it-works {
+    padding: 100px 0;
+    background-color: rgba(28, 24, 20, 0.9);
+    text-align: center;
+    border-top: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.how-it-works h2 {
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    color: var(--dark-color);
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.step {
+    position: relative;
+    padding: 0 20px;
+}
+
+.step-icon {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0 auto 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.step h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #edc282;
+}
+
+.step p {
+    color: #edc282;
+    line-height: 1.6;
+}
+
+/* Seção de Recursos com Design Diagonal */
+.features-diagonal {
+    position: relative;
+    padding: 100px 0;
+    background-color: rgba(28, 24, 20, 0.9);
+    border-top: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.features-diagonal h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    color: var(--dark-color);
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    background: #1c1814;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    border: 2px solid var(--border-color)
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.feature-icon-img {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 16px;
+    object-fit: contain;
+}
+
+/* Seção CTA Minimalista */
+.cta-minimal {
+    padding: 100px 0;
+    background-color: rgba(28, 24, 20, 0.9);
+    color: #edc282;
+    text-align: center;
+}
+
+.cta-minimal h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.cta-minimal p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+#course-signup-form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+#course-signup-form label {
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 6px;
+    display: block;
+    text-align: left;
+}
+
+#course-signup-form input,
+#course-signup-form select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid var(--border-color);
+    border-radius: 6px;
+    background: #1c1814;
+    color: var(--primary-color);
+    font-size: 1rem;
+    margin-top: 4px;
+    margin-bottom: 2px;
+    transition: border-color 0.2s;
+}
+
+#course-signup-form input:focus,
+#course-signup-form select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+#course-signup-form button.cta-button {
+    margin-top: 10px;
+}
+#form-success {
+    display: none;
+    color: #8fff96;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    padding: 18px 0 0 0;
+    transition: all 0.3s;
+    word-break: break-all;
+    text-align: center;
+}
+
+/* Footer Escuro */
+.footer-dark {
+    background-color: #1c1814;
+    color: #edc282;
+    padding: 60px 0 20px;
+    border-top: 2px solid var(--border-color);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-logo h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.footer-logo p {
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+.footer-links h4, .footer-contact h4 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+}
+
+.footer-contact p {
+    opacity: 0.7;
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+}
+.footer-link-1 {
+    color: #8fff96;
+    text-decoration: none;
+}
+.footer-link-1:hover {
+    text-decoration: underline;
+}
+.footer-link-2 {
+    color: #4e8eed;
+    text-decoration: none;
+}
+.footer-link-2:hover {
+    text-decoration: underline;
+}
+.footer-link-3 {
+    color: #6f44f2;
+    text-decoration: none;
+}
+.footer-link-3:hover {
+    text-decoration: underline;
+}
+.footer-link-4 {
+    color: #ffde05;
+    text-decoration: none;
+}
+.footer-link-4:hover {
+    text-decoration: underline;
+}
+.footer-icon {
+    width: 280px;
+    height: 280px;
+    margin-bottom: 10px;
+    object-fit: contain;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    color: #edc282;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.social-links a:hover {
+    opacity: 1;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero-asymmetric .container {
+        flex-direction: column;
+    }
+    .hero-content {
+        padding-right: 0;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    .hero-image {
+        transform: none;
+    }
+    .hero-asymmetric h1 {
+        font-size: 2.5rem;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
